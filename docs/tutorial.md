@@ -207,6 +207,8 @@ Curve and overall plots show pointwise intervals. Surface plots show posterior m
 
 A fit includes its retained training data as well as saved draws. Store and share it with the same care as the input data. The archive uses a non-pickle format.
 
+Keep the KernelMix version number with each archive and use the same version to reload it. The loader accepts archive schema 1 and rejects other schema numbers. Compatibility between different KernelMix versions is not guaranteed.
+
 ```python
 from pathlib import Path
 from tempfile import TemporaryDirectory
